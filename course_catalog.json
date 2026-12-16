@@ -30,6 +30,10 @@
       "name": "操作系统"
     },
     {
+      "id": "computer.computer-basics.distributed-systems",
+      "name": "分布式系统"
+    },
+    {
       "id": "computer.embedded",
       "name": "嵌入式 / 微机原理"
     },
@@ -1907,6 +1911,47 @@
         "选人用人"
       ],
       "publish_path": "人文历史/百家讲坛/赵玉平-百家讲坛系列"
+    },
+    "UW-CSE590A-Systems-for-ML": {
+      "title": "UW CSE 590A：大模型系统（Systems for ML）",
+      "direction": "大模型系统 · Transformer/推理服务/KV缓存/分布式训练/RLHF",
+      "category_paths": [
+        "computer.ai.llm"
+      ],
+      "tags": [
+        "大模型系统",
+        "LLM",
+        "Transformer",
+        "FlashAttention",
+        "vLLM",
+        "KV缓存",
+        "分布式训练",
+        "3D并行",
+        "RLHF",
+        "华盛顿大学"
+      ],
+      "publish_path": "计算机/人工智能/大模型/UW-CSE590A-Systems-for-ML"
+    },
+    "MIT-6.824-分布式系统": {
+      "title": "MIT 6.824：分布式系统",
+      "direction": "分布式系统 · 共识/Raft/复制/一致性/分布式事务",
+      "category_paths": [
+        "computer.computer-basics.distributed-systems",
+        "postgraduate.408.networking"
+      ],
+      "tags": [
+        "分布式系统",
+        "Raft",
+        "共识算法",
+        "GFS",
+        "ZooKeeper",
+        "Aurora",
+        "Spanner",
+        "分布式事务",
+        "比特币",
+        "MIT"
+      ],
+      "publish_path": "计算机/计算机基础/分布式系统/MIT-6.824-分布式系统"
     }
   }
 }
